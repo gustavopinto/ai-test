@@ -1,0 +1,7 @@
+project,tool,operators,scope,threshold,exclusions,notes
+P1,pytest-gremlins 1.9,arithmetic+boolean+boundary+comparison+return (default all),paths=app,MS>=75,__init__/main.py/__pycache__,test subset via gremlins_test_files.sh (exclui baseline sujo); workers=6 batch=10
+P2,pytest-gremlins,arithmetic+boolean+boundary+comparison+return (default all),paths=src + gremlin-targets=src/domain+src/common,MS>=70,__init__/main.py/__pycache__,test-mutation roda tests/unit; --cov=src
+P3,go-gremlins unleash,go operators (default),coverpkg=./internal/...,efficacy>=70 + mutant-coverage>=70,cmd/test/gen/graphql core/repositories/explorer,workers=2; timeout-coeff=2
+P4,pytest-gremlins + mutmut,arithmetic+boolean+boundary+comparison+return (gremlins); mutmut default,paths=src + mutmut paths=3 files,MS>=70,__init__/main.py/__pycache__,mutmut opcional (manual gate)
+P5,pytest-gremlins,arithmetic+boolean+boundary+comparison+return (default all),gremlin-targets=src/core+utils+models+guardrails+context+experiments+commands+repositories+events+api,MS>=70,__init__/main.py/app.py/context generated,test subset test/unit/*
+P6,custom runner (bash+worktree),boolean+negate_cond+remove_cond+return_values (18 mutantes catalogados),src/main/kotlin,NA,generated/mocks/tests/resources,operadores arithmetic/conditions_boundary/increment_decrement/invert_negatives habilitados mas sem mutantes; string_literal desabilitado

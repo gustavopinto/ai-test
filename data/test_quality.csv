@@ -1,0 +1,7 @@
+project,trivial_assert_standalone,skip_xfail_markers,mock_files,skip_nature
+P1,9,105,223,mistos (condicionais + fixos)
+P2,0,31,348,condicionais (dependency unavailable)
+P3,0,0,35,n/a
+P4,0,3,8,condicionais
+P5,14,30,214,condicionais (Redis/Postgres/pybreaker nao disponivel)
+P6,0,0,3,n/a

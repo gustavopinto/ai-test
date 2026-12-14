@@ -1,0 +1,7 @@
+project,commits,distinct_authors,top_author_share,lifetime_days,commits_per_month,co_authored_trailers,ai_tools,team_shape
+P1,1287,8,77.1%,127,304,465,"Claude Code(409)+Claude(36)+Cursor(18)",1 author dominante + bots (38 commits auto-delivery)
+P2,666,9,27.9%,261,77,8,Claude Haiku 4.5(8),distribuido (5 autores com 60+ commits)
+P3,180,14,72.8%,224,24,0,none,1 autor dominante; alta rotatividade (14 emails)
+P4,177,15,22.6%,210,25,62,"Claude(41)+Opus 4.6(9)+Sonnet(3)+Fable(3)",distribuido; nomes com variacoes (mesmo autor)
+P5,1044,21,17.2%,434,72,47,"Claude(22)+Opus 4.6(15)+Code(6)",mais distribuido; 30 nomes distintos
+P6,156,18,17.9%,356,13,27,"Claude(13)+Code(12)+Cursor(1)+Tamandua(1)",distribuido; 23 nomes (rotacao alta)

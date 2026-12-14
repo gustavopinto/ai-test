@@ -1,0 +1,7 @@
+project,test_files,test_cases,framework
+P1,604,7694,pytest (def test_*)
+P2,502,7085,pytest (def test_*) backend + vitest frontend
+P3,152,821,Ginkgo (It blocks) + go test
+P4,33,369,pytest (def test_*)
+P5,276,3865,pytest (def test_*)
+P6,18,110,junit5/kotest (fun)

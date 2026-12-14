@@ -1,0 +1,7 @@
+project,unit_files,integration_files,e2e_files,characteristics
+P1,~600 (tests/ raiz; 2137 @pytest.mark.asyncio),140 (in-process HTTP via ASGITransport+DB),0,monolitico: unit+integration misturados; conftest autouse; DB-backed
+P2,413 (tests/unit),88 (tests/integration) + domain,1 (tests/e2e),segregado por nivel (unit/domain/integration/e2e); frontend vitest separado
+P3,152 (_test.go em internal),26 (build tag integration; testcontainers/postgres),0,Go idiomatico: unit junto ao codigo; fixtures em test/
+P4,~23 (tests/ raiz),5 (_real/_contract (5 modules)),0,unit + contract real (servicos reais); integracao com servico financeiro separada
+P5,257 (test/unit em 20 subdirs),10 (test/integration),0 (evals LLM-as-judge),mais granular; evals/ separado; mocks/ dedicado
+P6,13 (src/test),10 (src/intTests),0,Kotlin: unit vs intTests

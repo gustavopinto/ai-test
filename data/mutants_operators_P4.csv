@@ -1,0 +1,6 @@
+operator,total,killed,survived,survival_rate
+boolean,389,230,159,40.9%
+return,396,276,120,30.3%
+comparison,175,108,67,38.3%
+boundary,128,33,95,74.2%
+arithmetic,58,52,6,10.3%

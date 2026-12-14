@@ -1,0 +1,9 @@
+file,coverage_pct,mutation_killed,mutation_total,mutation_score
+src/schemas/collection.py,100,0,4,0.0
+src/schemas/c360.py,100,0,1,0.0
+src/tools/n8n_tools.py,100,0,1,0.0
+src/clients/n8n.py,~100,0,20,0.0
+src/clients/tiana.py,~100,0,20,0.0
+src/clients/c360.py,43-80,23,57,40.0
+src/clients/financial_contract.py,~100,18,56,32.0
+src/observability/metrics.py,65,4,16,25.0

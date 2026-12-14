@@ -1,0 +1,9 @@
+project,coverage_pct,statements,missing,source,suite,result
+P1,88.3,35301,3460,coverage run --branch --source=app,full,7959 passed 207 failed 29 err; measured on a failing suite (DB-backed)
+P2,91.2,27947,2059,coverage run --branch --source=src,unit,6962 passed 2 failed (half_open_probe + spa_404)
+P3,59.1,1656,677,"go cover (unit, testable pkgs)",unit,"59.1% over 51 testable packages (business 89.5%, core 85%, database 13%); naive ./internal/... dilutes to 8.9% via untested pkgs"
+P4,88.3,3154,369,coverage run --branch --source=src,unit,375 passed 1 skipped
+P5,82.1,21938,3550,coverage run --branch --source=src,unit,4206 passed 1 xfailed
+P6,48.5,736,379,jacoco (unit),unit,unit green; jacoco line 48.5% / branch 60.5%; intTest needs DynamoDB
+P7,62.8,5273,1708,coverage run --branch --source=src,unit,327 passed 5 errors (5 eval/live need LLM token)
+P8,52.6,3454,1638,jacoco (unit),unit,270 tests build on JDK 25; jacoco line 52.6% / branch 50.3%

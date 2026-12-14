@@ -1,0 +1,7 @@
+project,suite,result,coverage,notes
+P1,full (pytest),many F/E (interrompido),65.0% (pre-existing .coverage),suite DB-backed lenta; nao completou em 36min
+P2,unit (pytest),6941 tests 2 failed,93.0% (unit),2 falhas em seams nao-comportamentais
+P3,unit (go test),38 pacotes ok,8.7% (unit; domain/repository so via integration),rodou via host Go 1.26.7 + GOTOOLCHAIN; gen-graphql exigia toolchain correto
+P4,unit (pytest),375 passed 1 skipped,88.3%,verde
+P5,unit (pytest),4206 passed 1 xfailed,84.0%,verde
+P6,unit (gradle test),BUILD SUCCESSFUL,n/a (jacoco nao extraido),3 intTests falham (DynamoDB/LocalStack ausente); unit passou

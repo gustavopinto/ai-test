@@ -1,0 +1,5 @@
+project,total_patch_targets,external_pct,infra_pct,logic_pct
+P1,242,12,15,74
+P2,456,11,51,38
+P4,2,0,0,100
+P5,199,23,22,56

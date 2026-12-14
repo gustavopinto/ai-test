@@ -1,0 +1,7 @@
+# Third-party Python packages used by the analysis scripts.
+# Every other script uses only the Python standard library.
+matplotlib==3.11.2        # scripts/meta/gen_sparklines.py
+tree-sitter==0.27.0       # scripts/static/*_kotlin.py
+tree-sitter-kotlin==1.1.0 # scripts/static/*_kotlin.py
+# For scripts/dynamic/analyze_order_dependence.py, install pytest-randomly in
+# the virtual environment of the project under test, not here.

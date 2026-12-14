@@ -1,0 +1,7 @@
+project,test_touching_commits,skip_xfail,assert_related,delete_test,fix_test,weaken_relax
+P1,554,9,1,3,19,0
+P2,314,4,1,2,12,0
+P3,53,1,0,0,1,0
+P4,45,0,0,0,1,0
+P5,414,13,2,1,23,0
+P6,32,0,0,0,3,0

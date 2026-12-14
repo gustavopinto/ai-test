@@ -1,0 +1,7 @@
+project,total_mutants,killed,survived,mutation_score,timeout,error,pardoned,scope,mode
+P4,1146,697,447,60.9%,1,1,0,full src (local),local full run (35min)
+P5,6766,5652,1107,83.6%,0,0,7,test/unit full (local),local full run (88min)
+P2,910,809,101,88.9%,0,0,0,src/domain + src/common (local),local run (excl. 2 broken tests)
+P6,21,12,2,85.7%,0,7,0,src/main/kotlin (8 files),"custom runner (mutation_run.sh), 18 catalog entries -> 21 mutants; 7 apply-errors (stale snippets)"
+P3,133,128,0,96.2%,0,0,5,internal/business (19 packages),"go-gremlins, timeout-coeff=20; 128 killed 0 lived over business layer; 5 not-covered; efficacy 100%"
+P7,1591,0,0,n/a (100% error),0,1591,0,pytest-gremlins; 1591 gremlins all errored (tool cannot apply mutants to this codebase; suite itself green 327 passed),"pytest-gremlins; 1591 gremlins all errored (tool/config issue, not a real score)"

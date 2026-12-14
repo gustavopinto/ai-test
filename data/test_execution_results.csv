@@ -1,0 +1,7 @@
+project,total_tests,passed,failed,skipped_xfailed,error_rate,notes
+P1,8190,n/a (interrupted),many F/E,n/a,n/a,suite DB-backed; nao completou em 36min (interrompida)
+P2,6941,6939,2,0,0.03%,2 falhas em seams nao-comportamentais (circuit-breaker probe + spa-index)
+P3,38 packages,20 ok,24 setup-failed,n/a,n/a,integration nao rodou (schema.sql ausente); unit 20/38 ok
+P4,376,375,0,1 skipped,0.0%,verde
+P5,4207,4206,0,1 xfailed,0.0%,verde
+P6,n/a,unit passou,3 intTest fail,n/a,0.0% (unit),3 intTests falham por DynamoDB/LocalStack ausente

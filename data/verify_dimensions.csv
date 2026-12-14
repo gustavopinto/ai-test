@@ -1,0 +1,9 @@
+project,language,total_tests,state_field_pct,boundary_pct,negative_pct,property_based_pct,output_assert_pct
+P1,python,3446,9.7,42.0,6.1,0.0,45.9
+P2,python,4827,10.8,47.0,2.3,0.0,45.0
+P4,python,323,7.4,22.6,5.0,0.0,40.9
+P5,python,4027,14.3,41.6,4.1,0.0,41.3
+P3,go,774,32.2,19.6,19.0,0.0,15.9
+P6,kotlin,89,68.5,33.7,5.6,0.0,50.6
+P7,python,253,20.2,22.9,8.7,0.0,32.8
+P8,kotlin,251,62.2,0.8,19.5,0.0,85.3

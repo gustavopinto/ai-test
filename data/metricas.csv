@@ -1,0 +1,7 @@
+project,language,source_loc,test_loc,test_source_ratio,coverage_pct,coverage_source,mutation_tool,mutation_threshold,notes
+P1,Python+TypeScript,79444,125816,1.58,65.0,.coverage report,pytest-gremlins,>=75,marketing-tech journey platform
+P2,Python+TypeScript,95980,103658,1.08,93.0 (unit),pytest-cov src,pytest-gremlins,>=70,conversational-AI support backend
+P3,Go,23183,13287,0.57,not_run,go cover,go-gremlins,>=70 (efficacy+mutant-cov),financial cash-flow read API
+P4,Python,3942,2772,0.70,88.30,pytest-cov src,pytest-gremlins+mutmut,>=70,MCP tool server
+P5,Python,40665,53964,1.33,84.0,pytest-cov src,pytest-gremlins,>=70,multi-agent LLM platform
+P6,Kotlin,1625,1807,1.11,not_run,jacoco,custom runner,n/a,customer segmentation read-side API

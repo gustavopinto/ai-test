@@ -1,0 +1,8 @@
+project,language,rounds,order_dependent,deterministic_fail,tool,notes
+P2,python,3,4,2,pytest-randomly,OD tests pass in some orders fail in others; 2 deterministic seams (half_open_probe + spa_404)
+P4,python,3,0,0,pytest-randomly,fully deterministic across shuffled orders
+P5,python,3,2,0,pytest-randomly,2 OD in test_skills_runtime (langfuse cache); suite otherwise green
+P3,go,3,0,0,go test -shuffle=on,no OD across shuffled packages
+P7,python,3,0,5,pytest-randomly,5 deterministic eval/live errors (LLM token); 0 OD
+P6,kotlin,3,0,0,junit-platform MethodOrderer$Random,0 OD across 3 shuffled runs (random method+class order)
+P8,kotlin,3,0,0,junit-platform MethodOrderer$Random,0 OD (kotest via JUnit5)

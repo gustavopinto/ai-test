@@ -1,0 +1,7 @@
+project,CLAUDE_md,AGENTS_md,claude_dir,claude_dir_contents,coauth_trailers,agent_mentions_in_docs,hooks_or_commands,evidence_level
+P1,yes,yes,yes,settings.local.json only,466,3,no,strong (trailers)
+P2,yes,yes,yes,hooks+rules+settings+worktrees,8,3,no,moderate (infra)
+P3,yes,no,yes,agents+commands+hooks+rules+settings+skills,0,2,yes (8 hooks + commands + skills),strong (rich infra)
+P4,yes,no,yes,commands+skills,62,2,no,moderate (trailers + skills)
+P5,yes,yes,yes,agents+commands+scripts+settings+skills,47,4,yes (2 hooks + many commands),strong (rich infra + trailers)
+P6,yes,no,yes,settings.local.json only,27,2,no,moderate (trailers only)

@@ -1,0 +1,7 @@
+project,co_author_count(last1000),test_commits(last500),top_author_commit_counts,agent_context_files
+P1,459,70,"3 authors dominant (992/131/47)",AGENTS.md+CLAUDE.md+CONTEXT.md
+P2,8,6,"3 authors (186/148/101)",AGENTS.md+CLAUDE.md
+P3,0,1,"1 author dominant (131); 2 minor",CLAUDE.md
+P4,31,6,"3 authors (40/20/15)",CLAUDE.md
+P5,47,11,"3 authors (180/125/113)",AGENTS.md+CLAUDE.md+CONTEXT.md
+P6,27,6,"3 authors (28/19/15)",CLAUDE.md

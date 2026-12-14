@@ -1,0 +1,13 @@
+# Local environments
+scripts/.venv-ts/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Intermediate outputs written by scripts/reproduce_all.sh
+data/_raw_*.txt
+
+# Never publish the mapping from P1..P8 to the real repositories
+anon_map.csv
+projects.local.*

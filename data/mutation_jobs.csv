@@ -1,0 +1,7 @@
+project,job_name,ci_status,auto_or_manual,gating,duration_samples_s,unit_test_duration_s,notes
+P1,test-mutation,disabled (2026-11-03),commented out,allow_failure (no gate),n/a,212-305,runs 60-70min/MR without merge gate -> disabled; mutation only via `make test-mutation` locally
+P2,mutation_test,manual,when:manual,allow_failure:true,null,291.8,manual button only; non-blocking; serialized after unit_test
+P3,mutation_tests,success,automatic,gated (efficacy>=70 + mutant-cov>=70),"950.1,779.5,486.5",474.5,mutation ~8-16min; blocks merge
+P4,test-mutation,success,automatic,gated (MS>=70),"144.5,172.8,231.5",122.2,mutation 1.2-1.9x unit time
+P5,test-mutation,success,automatic,gated (MS>=70),"407.1,441.9,291.5,344.6,344.0",null,mutation ~5-7min
+P6,tests,success,automatic,custom runner (hand-run),354.9,n/a,no separate mutation job; runner is hand-run

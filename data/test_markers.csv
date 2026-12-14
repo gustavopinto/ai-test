@@ -1,0 +1,7 @@
+project,skip_xfail_markers,skip_files,mock_files,test_framework
+P1,105,87,223,pytest
+P2,31,44,348,pytest (backend) + vitest (frontend)
+P3,0,0,35,go test (testify)
+P4,3,2,8,pytest
+P5,30,24,214,pytest
+P6,0,0,3,junit5 (kotest/mockk)

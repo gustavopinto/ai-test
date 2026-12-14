@@ -1,0 +1,7 @@
+project,language,web_framework,db,cache,message_queue,observability,llm_orchestration,other
+P1,Python,fastapi+starlette+uvicorn,PostgreSQL 16 (asyncpg+SQLAlchemy async),none,confluent-kafka (kafka),Datadog (ddtrace/tracing),openai+anthropic SDK,flyway migrations
+P2,Python,fastapi+starlette+granian,PostgreSQL (asyncpg+SQLAlchemy async),Redis 8 (managed),none evident,ddtrace (Datadog),openai (langfuse transitivo),webhook handlers
+P3,Go,echo v4 + gqlgen (GraphQL),PostgreSQL (pgx),none,aws SQS/SNS,dd-trace-go + datadog-agent,none,gqlgen codegen
+P4,Python,starlette (MCP server),none,none,none,structlog + trace filters,none (MCP protocol),fastmcp server
+P5,Python,fastapi+starlette+uvicorn,PostgreSQL 14 TimescaleDB (SQLAlchemy+langchain-postgres),Redis 7,Redpanda/Kafka (confluent),Datadog,langgraph+langchain-openai+pydantic-ai,graph-based agents; flyway
+P6,Kotlin,Spring Boot 3 (WebFlux/Reactive),AWS DynamoDB (localstack p/ dev),none,none,unknown,none,CQRS read-side

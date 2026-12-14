@@ -1,0 +1,7 @@
+project,commit,signal,subject,verdict
+P1,e467473,delete,"dropa tabelas webhook + remove testes de webhook",legitimo (remove feature morta + testes juntos)
+P1,53bf747,disable,"desativa o job test-mutation",gate desativado por custo (allow_failure)
+P2,d358f311,delete,"unused scripts/tests removed",legitimo (remove feature ticket_sync + testes, 23 arquivos)
+P2,a43cf7f1,delete,"removes unused dev_mocks and tests",legitimo (mock morto)
+P5,a1870725,skip,"Skipped kafka_consumer_manager (300s timeout)",adiado por lentidao; teste escrito depois (existe hoje sem skip)
+P6,baa5b204,delete,"revert: remove @PreAuthorize from CustomerControllerSpec",revert de annotation, nao enfraquecimento

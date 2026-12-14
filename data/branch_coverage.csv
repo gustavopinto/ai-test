@@ -1,0 +1,9 @@
+project,line_pct,branch_pct,statements,missing,branches,source,suite,notes
+P1,88.3,82.4,35301,3460,11158,coverage run --branch --source=app,pytest tests,7959 passed 207 failed 29 err,gap 5.9pt; DB-backed suite now runs (15min); not green
+P2,91.2,85.7,27947,2059,7038,coverage run --branch --source=src,pytest tests/unit,6962 passed 2 failed,gap 5.5pt; 2 known non-behavioral seams
+P4,88.3,87.0,3154,369,616,coverage run --branch --source=src,pytest tests,375 passed 1 skipped,gap 1.3pt
+P5,82.1,74.9,21938,3550,5276,coverage run --branch --source=src,pytest test/unit,4206 passed 1 xfailed,gap 7.2pt
+P3,8.9,NA,NA,NA,NA,go test -coverprofile ./internal/...,go test,20 pkg ok,statement coverage only (Go has no native branch cov)
+P6,48.5,60.5,736,379,147,jacoco (unit),gradle test,unit green; branch 60.5% via JaCoCo
+P7,62.8,46.1,5273,1708,1518,coverage run --branch --source=src,pytest tests,327 passed 5 err; gap 16.7pt
+P8,52.6,50.3,3454,1638,963,jacoco (unit),gradle test,270 tests; line 52.6% branch 50.3%

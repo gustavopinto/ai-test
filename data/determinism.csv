@@ -1,0 +1,5 @@
+project,suite,runs,pass,fail,verdict,notes
+P2,tests/unit (pytest),3,6962,2,deterministic-failing,3/3 identical (same 2 seams fail; 6962 pass)
+P4,tests (pytest),5,375,0,deterministic,5/5 identical (375 passed 1 skipped)
+P5,test/unit (pytest),5,4206,0,deterministic,5/5 identical (4206 passed 1 xfailed)
+P7,tests (pytest -m not live),3,327,0,deterministic,3/3 identical (327 passed; 5 live evals deselected)
